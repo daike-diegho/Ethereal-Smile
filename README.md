@@ -4,7 +4,7 @@
 
 <h1 align="center">Ethereal Smile</h1>
 
-<p align="center"><em>Sorriso Etéreo</em> · An interactive light and sound sculpture by Diegho P.C. · 2026</p>
+<p align="center"><em>Ethereal-Smile</em> · An interactive light and sound sculpture by Diegho P.C. · 2026</p>
 
 <p align="center">
   <a href="assets/demo.mp4"><img src="assets/demo.gif" width="39%" alt="A hand moves above the sensor and a smile of nine amber LEDs lights up"></a>
