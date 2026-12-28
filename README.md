@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ethereal-smile/dhdxs.png" width="185" alt="DHD-XS">
+  <img src="assets/dhdxs.png" width="185" alt="DHD-XS">
 </p>
 
 <h1 align="center">Ethereal Smile</h1>
@@ -7,11 +7,11 @@
 <p align="center"><em>Sorriso Etéreo</em> · An interactive light and sound sculpture by Diegho P.C. · 2026</p>
 
 <p align="center">
-  <a href="assets/ethereal-smile/demo.mp4"><img src="assets/ethereal-smile/demo.gif" width="39%" alt="A hand moves above the sensor and a smile of nine amber LEDs lights up"></a>
-  <img src="assets/ethereal-smile/workbench.jpg" width="52%" alt="The open 3D-printed enclosure, speaker and soldered circuit board on the workbench">
+  <a href="assets/demo.mp4"><img src="assets/demo.gif" width="39%" alt="A hand moves above the sensor and a smile of nine amber LEDs lights up"></a>
+  <img src="assets/workbench.jpg" width="52%" alt="The open 3D-printed enclosure, speaker and soldered circuit board on the workbench">
 </p>
 
-<p align="center"><a href="assets/ethereal-smile/demo.mp4"><strong>Watch the prototype with sound</strong></a> · 5 seconds · MP4</p>
+<p align="center"><a href="assetse/demo.mp4"><strong>Watch the prototype with sound</strong></a> · 5 seconds · MP4</p>
 
 Hold your hand just above the sensor, then slowly lift it. The smile grows brighter and the pitch rises. Lift your hand out of range and the face goes dark, leaving the speaker silent.
 
