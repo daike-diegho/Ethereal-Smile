@@ -11,7 +11,7 @@
   <img src="assets/workbench.jpg" width="52%" alt="The open 3D-printed enclosure, speaker and soldered circuit board on the workbench">
 </p>
 
-<p align="center"><a href="assetse/demo.mp4"><strong>Watch the prototype with sound</strong></a> · 5 seconds · MP4</p>
+<p align="center"><a href="assets/demo.mp4"><strong>Watch the prototype with sound</strong></a> · 5 seconds · MP4</p>
 
 Hold your hand just above the sensor, then slowly lift it. The smile grows brighter and the pitch rises. Lift your hand out of range and the face goes dark, leaving the speaker silent.
 
